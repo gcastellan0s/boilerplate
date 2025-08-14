@@ -1,0 +1,112 @@
+<template>
+  <q-card class="fit no-shadow card_style q-pa-none q-ma-none" bordered>
+    <q-card-section class="q-pb-none">
+      <q-item dense class="q-pa-sm">
+        <q-item-section>
+          <q-item-label>
+            <div class="title" :class="$q.dark.isActive ? 'dark_text' : 'text-grey-8'">User Activity Timeline</div>
+          </q-item-label>
+        </q-item-section>
+      </q-item>
+    </q-card-section>
+    <q-card-section class="row q-pb-none q-pt-none q-pl-lg">
+      <q-timeline class="q-mt-none">
+        <q-timeline-entry color="orange">
+          <div class="text-subtitle2 text-weight-medium" :class="$q.dark.isActive ? 'dark_text' : 'text-grey-8'">
+            <div class="row">
+              <div class="col-8">Client Meeting</div>
+              <div class="col-4 text-right text-weight-regular" :class="$q.dark.isActive ? 'dark_text' : 'text-grey-6'">Today</div>
+            </div>
+          </div>
+          <div class="text-subtitle2 text-weight-regular q-mt-xs" :class="$q.dark.isActive ? 'dark_text' : 'text-grey-7'">
+            Project meeting with john @10:15am
+          </div>
+          <div class="text-subtitle2 q-mt-xs">
+            <q-list>
+              <q-item class="q-pl-none">
+                <q-item-section avatar>
+                  <q-avatar>
+                    <img src="https://cdn.quasar.dev/img/avatar3.jpg" alt="">
+                  </q-avatar>
+                </q-item-section>
+
+                <q-item-section>
+                  <q-item-label :class="$q.dark.isActive ? 'dark_text' : 'text-grey-8'" class="text-subtitle2 text-weight-medium ">Lester McCarthy (Client)
+                  </q-item-label>
+                  <q-item-label class="text-subtitle2 text-weight-regular q-mt-xs" :class="$q.dark.isActive ? 'dark_text' : 'text-grey-7'" caption lines="1">
+                    CEO of ThemeSelection
+                  </q-item-label>
+                </q-item-section>
+              </q-item>
+            </q-list>
+          </div>
+        </q-timeline-entry>
+
+        <q-timeline-entry color="primary">
+          <div class="text-subtitle2 text-weight-medium" :class="$q.dark.isActive ? 'dark_text' : 'text-grey-8'">
+            <div class="row">
+              <div class="col-8">Create a new project for client</div>
+              <div class="col-4 text-right text-weight-regular" :class="$q.dark.isActive ? 'dark_text' : 'text-grey-6'">2 days ago</div>
+            </div>
+          </div>
+          <div class="text-subtitle2 text-weight-regular q-mt-xs text-grey-7">
+            Add files to new design folder
+          </div>
+        </q-timeline-entry>
+
+        <q-timeline-entry color="info">
+          <div class="text-subtitle2 text-weight-medium" :class="$q.dark.isActive ? 'dark_text' : 'text-grey-8'">
+            <div class="row">
+              <div class="col-8">Shared 2 New Project Files</div>
+              <div class="col-4 text-right text-weight-regular text-grey-7">6 days ago</div>
+            </div>
+          </div>
+          <div class="text-subtitle2 text-weight-regular q-mt-xs" :class="$q.dark.isActive ? 'dark_text' : 'text-grey-6'">
+            Sent by Mollie Dixon
+          </div>
+          <div class="text-subtitle2 q-mt-xs">
+            <q-icon size="19px" class="q-pb-xs" color="orange" name="description"/>
+            <span class="text-weight-medium q-ml-xs" :class="$q.dark.isActive ? 'dark_text' : 'text-grey-8'">App Guidelines</span>
+
+            <q-icon size="19px" class="q-ml-md q-pb-xs" color="green" name="dashboard"/>
+            <span class="text-weight-medium q-ml-xs" :class="$q.dark.isActive ? 'dark_text' : 'text-grey-8'">Testing Results</span>
+          </div>
+        </q-timeline-entry>
+
+        <q-timeline-entry color="grey">
+          <div class="text-subtitle2 text-weight-medium" :class="$q.dark.isActive ? 'dark_text' : 'text-grey-8'">
+            <div class="row">
+              <div class="col-8">Project status updated</div>
+              <div class="col-4 text-right text-weight-regular" :class="$q.dark.isActive ? 'dark_text' : 'text-grey-6'">10 days ago</div>
+            </div>
+          </div>
+          <div class="text-subtitle2 text-weight-regular q-mt-xs text-grey-7">
+            Woocommerce iOS App Completed
+          </div>
+        </q-timeline-entry>
+
+      </q-timeline>
+    </q-card-section>
+  </q-card>
+</template>
+<script>
+
+export default {
+  name: "UserActivityTimeline",
+  data() {
+    return {}
+  }
+}
+</script>
+<style scoped>
+.title {
+  font-size: 1.125rem !important;
+  font-weight: 500;
+}
+
+.subtitle {
+  font-size: 0.8125rem !important;
+  font-weight: 400;
+  letter-spacing: normal;
+}
+</style>
